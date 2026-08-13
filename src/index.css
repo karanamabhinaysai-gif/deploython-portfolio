@@ -1,0 +1,15 @@
+@import './styles/main.css';
+
+/* App Global Wrapper */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+#main-content {
+  flex-grow: 1;
+  width: 100%;
+}
